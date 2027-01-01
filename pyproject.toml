@@ -1,0 +1,28 @@
+[project]
+name = "scenesearch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "elhidaniassmaa", email = "assmaaelhidani@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "opencv-python-headless>=5.1.0.95",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+]
+
+[project.scripts]
+scenesearch = "scenesearch:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
